@@ -1,0 +1,15 @@
+{%extends "bootstrap/base.html"%}
+
+{%block content%}
+<div class="row">
+            <div class="col">
+                <form action=""method="post" class="form-control">
+    {%csrf_token %}
+    <input class="form-control" type="text" name="title"value="{{todo.title}}"placeholder="Enter your todo title..."/>
+    <button type="submit" class="btn btn-success mt-2">Save</button>
+</form>
+
+            </div>
+        </div>
+
+{%endblock content%}
